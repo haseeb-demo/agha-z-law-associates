@@ -1,0 +1,113 @@
+{
+  "longitude": 74.3154362,
+  "input_id": "822c19f4-0509-49a9-b8b0-6ed615343e6c",
+  "link": "https://www.google.com/maps/place/Agha%27z+Law+Associates/data=!4m7!3m6!1s0x3919052e6808fc07:0x43ddc7602b9aea51!8m2!3d31.5510959!4d74.3154362!16s%2Fg%2F11zyzwmk7x!19sChIJB_wIaC4FGTkRUeqaK2DH3UM?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "4890283986256587345",
+  "title": "Agha'z Law Associates",
+  "categories": [
+    "Law firm",
+    "Criminal justice attorney",
+    "Employment attorney",
+    "Family law attorney",
+    "Immigration attorney",
+    "Attorney",
+    "Legal services",
+    "Real estate attorney",
+    "Tax attorney"
+  ],
+  "category": "Law firm",
+  "address": "Suite no 2 second floor, Agha'z Law Associates, Arshad Plaza, 83/A Temple Rd, Mozang Chungi, Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "8 AM–10 PM"
+    ],
+    "Monday": [
+      "8 AM–10 PM"
+    ],
+    "Saturday": [
+      "8 AM–10 PM"
+    ],
+    "Sunday": [
+      "8 AM–10 PM"
+    ],
+    "Thursday": [
+      "8 AM–10 PM"
+    ],
+    "Tuesday": [
+      "8 AM–10 PM"
+    ],
+    "Wednesday": [
+      "8 AM–10 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 323 8810647",
+  "plus_code": "H828+C5 Lahore, Pakistan",
+  "review_count": 1,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "latitude": 31.5510959,
+  "longtitude": 74.3154362,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfZ9UeK8eLij97eG6E_HvUluMSpbrz_arz2DZyYmBbJlswz5N7PZ3plqBxXJ8dkv7yZSVJOyEBtqVDU8Zw7eGVEBEXEGHPUc0L40I10TvT8BxHg73fEQBzv3ZzUbKzR2cod7a8PL8HM8H2=w533-h240-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x3919052e6808fc07:0x43ddc7602b9aea51",
+  "street_view_url": "",
+  "place_id": "ChIJB_wIaC4FGTkRUeqaK2DH3UM",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "103255230869246224845",
+    "name": "Agha'z Law Associates (Owner)",
+    "link": "https://www.google.com/maps/contrib/103255230869246224845"
+  },
+  "complete_address": {
+    "borough": "Mozang Chungi",
+    "street": "Suite no 2 second floor, Arshad Plaza, 83/A Temple Rd",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Noor Fatima Sabir",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJFThIOSHjwgIolvmG0eSoKgXvKTiy-v2GThb3F2gr1_UbLdA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "2 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2poa1RWTmxUbUZUUzIxblNHTlNRbVZ0TlcxYVFtYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/105957027738988393686/reviews?hl=en-US",
+      "posted_at_unix_micros": 1790376134244206,
+      "updated_at_unix_micros": 1790376134244206,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2026-09-25T22:42:14.244206Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
